@@ -1,0 +1,10 @@
+
+# Core
+Django>=5.2
+djangorestframework
+gunicorn
+python-dotenv
+dj-database-url
+psycopg2-binary
+whitenoise
+
